@@ -1,10 +1,13 @@
 ## BIOSの設定
 RAID on -> AHCI にしておく
-
-<!-- TODO UEFI or Leagcy -->
+BootはLegacyを選択する
 
 ## GPUドライバのインストール
 `nvidia-390`をつかった．これはaptでインストールできる．
+
+```
+apt install nvidia-390
+```
 
 ## NVIDIA Dockerのインストール
 [NVIDIA Docker](https://github.com/NVIDIA/nvidia-docker)をインストールした．ドライバがインストールされた状態でREADMEに従えばインストールできる．
