@@ -1,5 +1,5 @@
 ## BIOSの設定
-RAID on -> AHCI にしておく
+RAID on -> AHCI にしておく  
 BootはLegacyを選択する
 
 ## GPUドライバのインストール
