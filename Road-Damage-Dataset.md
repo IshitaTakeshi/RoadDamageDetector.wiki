@@ -4,19 +4,20 @@ https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
 
 地域毎のデータ枚数の一覧が知りたいです。
 
-| location | train | test |
-|:-----------|------------:|------------:|
-| Adachi | | |
-| Chiba | | |
-| Muroran | | |
-| Ichihara | | |
-| Sumida | | |
-| Nagakute | | |
-| Numazu | | |
-| 合計| | |
+| location | train |  val |
+|:---------|:------|:-----|
+| Adachi   | 1320  |  330 |
+| Chiba    |  373  |   94 |
+| Ichihara |  203  |   51 |
+| Muroran  | 1716  |  429 |
+| Nagakute | 1092  |  274 |
+| Numazu   | 1625  |  407 |
+| Sumida   |  911  |  228 |
+| All      | 7240  | 1813 |
 
 # データセット情報
 データを展開した後のディレクトリ構成や、ファイル構成を書いてください。
+
 ## ディレクトリ構成
 
 
