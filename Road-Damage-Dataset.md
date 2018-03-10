@@ -187,7 +187,7 @@ Annotations/Adachi_20170906153135.xml
 ファイルに書き込まれているbounding boxの座標はは左上を(1, 1)としているため，コード内で左上が(0, 0)になるように補正している．
 
 ```
-bbox.append([int(bndbox_anno.find(tag).text) - 1 for tag in ('ymin', 'xmin', 'ymax', 'xmax')])
+[int(bndbox_anno.find(tag).text) - 1 for tag in ('ymin', 'xmin', 'ymax', 'xmax')]
 ```
 
 bounding boxとラベルを表示すると次のようになる．
