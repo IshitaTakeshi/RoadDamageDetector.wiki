@@ -2,7 +2,7 @@
 入手元
 https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
 
-地域毎のデータ枚数の一覧が知りたいです。
+## 地域毎のデータ枚数
 
 | location | train |  val |
 |:---------|:------|:-----|
