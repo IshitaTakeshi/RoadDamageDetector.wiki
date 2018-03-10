@@ -188,13 +188,14 @@ Annotations/Adachi_20170906153135.xml
 
 ```
 bbox.append([int(bndbox_anno.find(tag).text) - 1 for tag in ('ymin', 'xmin', 'ymax', 'xmax')])
+```
+
 bounding boxとラベルを表示すると次のようになる．
 
 ![](bbox_sample.jpg)
 
 表示のためにスコアをnanに設定しているが，predictionの際にはここにconfidenceが書き込まれる．
 
-```
 
 ## データ例
 
