@@ -20,6 +20,41 @@ https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
 
 ## ディレクトリ構成
 
+```
+RoadDamageDataset
+|-- Adachi
+|   |-- Annotations # アノテーションがXML形式で格納されている
+|   |-- ImageSets
+|   |   `-- Main    # JPEGImages/Annotations 内のどのデータが
+                    # train/val になるかを指定している 
+|   |-- JPEGImages  # 画像データが入っている
+|   `-- labels      # テキストファイルが入っているが学習にもテストにも使っていない
+|-- Chiba           # 他の地区についてもフォーマットは同じ
+|   |-- ...
+|-- Ichihara
+|   |-- ...
+|-- Muroran
+|   |-- ...
+|-- Nagakute
+|   |-- ...
+|-- Sumida
+|   |-- ...
+|-- Numazu
+|   |-- Annotations
+|   |-- Annotations-original  # Numazuにだけoriginalのアノテーションが含まれているが
+                              # こちらは学習には使っていない
+|   |-- ImageSets
+|   |   `-- Main
+|   |-- JPEGImages
+|   `-- labels
+|-- All              # 全地区のデータを統合して格納している
+    |-- Annotations
+    |-- ImageSets
+    |   `-- Main
+    |-- JPEGImages
+    `-- labels
+```
+
 
 ## ファイル構成
 個別のアノテーションデータがどこにあるのか。一覧のリストはどれか
