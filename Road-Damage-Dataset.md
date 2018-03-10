@@ -18,7 +18,7 @@ https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
 ## 道路の損傷のクラス分け
 以下の図のようにクラス分けされている．
 
-![](RoadDamageTypeDef.png)
+![](https://raw.githubusercontent.com/sekilab/RoadDamageDetector/0400b6d86f78f23c5c1a3f87c81ea4e36c67f07c/images/RoadDamageTypeDef.png)
 
 ## ディレクトリ構成
 
