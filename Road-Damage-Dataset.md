@@ -199,16 +199,29 @@ bounding boxとラベルを表示すると次のようになる．
 ## データ例
 
 ### Adachi
+
 <img src="Adachi_20170906093835.jpg" width="200">
+
 ### Chiba
+
 <img src="Chiba_20170913094022.jpg" width="200">
+
 ### Ichihara
+
 <img src="Ichihara_20170929090558.jpg" width="200">
+
 ### Muroran
+
 <img src="Muroran_20170905134120.jpg" width="200">
+
 ### Nagakute
+
 <img src="Nagakute_20170907131526.jpg" width="200">
+
 ### Numazu
+
 <img src="Numazu_20170905143657.jpg" width="200">
+
 ### Sumida
+
 <img src="Sumida_20170907132337.jpg" width="200">
