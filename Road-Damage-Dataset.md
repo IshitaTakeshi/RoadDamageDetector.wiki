@@ -200,28 +200,28 @@ bounding boxとラベルを表示すると次のようになる．
 
 ### Adachi
 
-<img src="Adachi_20170906093835.jpg" width="200">
+<img src="Adachi_20170906093835.jpg" width="400">
 
 ### Chiba
 
-<img src="Chiba_20170913094022.jpg" width="200">
+<img src="Chiba_20170913094022.jpg" width="400">
 
 ### Ichihara
 
-<img src="Ichihara_20170929090558.jpg" width="200">
+<img src="Ichihara_20170929090558.jpg" width="400">
 
 ### Muroran
 
-<img src="Muroran_20170905134120.jpg" width="200">
+<img src="Muroran_20170905134120.jpg" width="400">
 
 ### Nagakute
 
-<img src="Nagakute_20170907131526.jpg" width="200">
+<img src="Nagakute_20170907131526.jpg" width="400">
 
 ### Numazu
 
-<img src="Numazu_20170905143657.jpg" width="200">
+<img src="Numazu_20170905143657.jpg" width="400">
 
 ### Sumida
 
-<img src="Sumida_20170907132337.jpg" width="200">
+<img src="Sumida_20170907132337.jpg" width="400">
