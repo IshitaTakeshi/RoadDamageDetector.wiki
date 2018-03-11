@@ -44,7 +44,7 @@ RoadDamageDataset
 |-- Numazu
 |   |-- Annotations
 |   |-- Annotations-original  # Numazuにだけoriginalのアノテーションが含まれているが
-|   |                         # こちらは学習には使っていない
+|   |                         # 学習には使っていない
 |   |-- ImageSets
 |   |   `-- Main
 |   |-- JPEGImages
@@ -80,7 +80,7 @@ RoadDamageDataset/Adachi/
 |       |-- D44_{train,trainval,val}.txt
 |       |-- train.txt              # trainデータのファイルのIDの一覧
 |       |-- val.txt                # valデータのファイルのIDの一覧
-|       |-- trainval.txt           # trainとval
+|       |-- trainval.txt           # trainとvalを統合したもの
 |       |-- train_train.txt
 |       |-- train_trainval.txt
 |       `-- train_val.txt
