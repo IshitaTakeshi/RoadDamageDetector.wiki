@@ -3,14 +3,14 @@
 # クラス一覧
 ![](https://raw.githubusercontent.com/sekilab/RoadDamageDetector/0400b6d86f78f23c5c1a3f87c81ea4e36c67f07c/images/RoadDamageTypeDef.png)
 
-* [D00](##D00)
-* [D01](##D01)
-* [D10](##D10)
-* [D11](##D11)
-* [D20](##D20)
-* [D40](##D40)
-* [D43](##D43)
-* [D44](##D44)
+* [D00](#D00)
+* [D01](#D01)
+* [D10](#D10)
+* [D11](#D11)
+* [D20](#D20)
+* [D40](#D40)
+* [D43](#D43)
+* [D44](#D44)
 
 ## D00
 
