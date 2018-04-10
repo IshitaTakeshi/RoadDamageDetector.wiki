@@ -1,7 +1,9 @@
 損傷の例
 ========
+
 # クラス一覧
 ![](https://raw.githubusercontent.com/sekilab/RoadDamageDetector/0400b6d86f78f23c5c1a3f87c81ea4e36c67f07c/images/RoadDamageTypeDef.png)
+<figcaption>表1 損傷の種類とそのラベル (Maeda, Hiroya, et al. (2018))</figcaption>
 
 * [D00](#d00)
 * [D01](#d01)
@@ -11,6 +13,12 @@
 * [D40](#d40)
 * [D43](#d43)
 * [D44](#d44)
+
+# 画像サンプル
+
+## ライセンス
+[RoadDamageDataset](https://github.com/sekilab/RoadDamageDetector#road-damage-dataset)は[CC BY-SA 4.0ライセンス](https://creativecommons.org/licenses/by-sa/4.0/deed.en)のもとで配布されている
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/deed.en"><img alt="Creative Commons License" style="border-width:0" src="https://licensebuttons.net/l/by-sa/4.0/88x31.png" /></a>
 
 ## D00
 
