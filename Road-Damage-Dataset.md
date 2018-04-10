@@ -3,6 +3,7 @@
 https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
 
 ## 地域毎のデータ枚数
+<figcaption>表1 地域毎のデータ枚数</figcaption>
 
 | location | train |  val |
 |:---------|:------|:-----|
@@ -16,9 +17,12 @@ https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
 | All      | 7240  | 1813 |
 
 ## 道路の損傷のクラス分け
-以下の図のようにクラス分けされている．
+表2のようにクラス分けされている．
 
 ![](https://raw.githubusercontent.com/sekilab/RoadDamageDetector/0400b6d86f78f23c5c1a3f87c81ea4e36c67f07c/images/RoadDamageTypeDef.png)
+
+<figcaption>表2 損傷の種類とそのラベル (Maeda, Hiroya, et al. (2018))</figcaption>
+
 
 ## ディレクトリ構成
 
