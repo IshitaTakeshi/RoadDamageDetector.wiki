@@ -1,6 +1,6 @@
 # Road Damage Dataset
 入手元
-https://s3-ap-northeast-1.amazonaws.com/mycityreport/RoadDamageDataset.tar.gz
+https://mycityreport.s3-ap-northeast-1.amazonaws.com/02_RoadDamageDataset/RoadDamageDataset.tar.gz
 
 ## 地域毎のデータ枚数
 <figcaption>表1 地域毎のデータ枚数</figcaption>
